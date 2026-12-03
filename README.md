@@ -147,8 +147,7 @@ Tata-Data-Visualisation-Forage/
 
 ## Dashboard Preview
 
-<img width="867" height="467" alt="Tata_internship_dashboard" src="https://github.com/user-attachments/assets/32f5b0c5-9ddb-4d35-a661-c0361c567e27" />
-
+<img width="873" height="500" alt="Tata_internship_dashboard" src="https://github.com/user-attachments/assets/9bf65492-d1b6-44cb-90f4-a2ce25740f5a" />
 
 ---
 
